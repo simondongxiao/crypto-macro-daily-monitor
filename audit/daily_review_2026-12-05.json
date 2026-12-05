@@ -1,17 +1,11 @@
 {
-  "run_id": "47469736417",
-  "workflow_event": "schedule",
-  "run_attempt": "1",
-  "planned_run_bjt": "2026-12-05T05:03:00+08:00",
-  "actual_run_bjt": "2026-12-05T10:49:20.340740+08:00",
-  "retrieved_bjt": "2026-12-05T10:49:20.532399+08:00",
+  "run_id": "47470609006",
   "report_date": "2026-12-05",
-  "generated_at_bjt": "2026-12-05T10:49:20.340740+08:00",
-  "report": "reports/crypto_macro_daily_2026-12-05_104920BJT.docx",
-  "html": "reports/crypto_macro_daily_2026-12-05_104920BJT.html",
-  "index_html": "reports/index.html",
-  "active_conditions": "config/active_conditions.json",
-  "generation_status": "SUCCESS",
+  "generated_at_bjt": "2026-12-05T10:59:04.869857+08:00",
+  "generation_status": "DUPLICATE_SKIP",
+  "reused_report": "reports/crypto_macro_daily_2026-12-05_104920BJT.docx",
+  "reused_html": "reports/crypto_macro_daily_2026-12-05_104920BJT.html",
+  "note": "A successful report already exists for this business date; no historical report was overwritten.",
   "data_sources": {
     "generated_at": "2026-12-05T10:49:20.532399+08:00",
     "fields": {
@@ -342,5 +336,11 @@
       "estimated_or_derived_count": 7
     },
     "guardrail": "A successful report only means the document build completed; field-level availability and freshness are recorded separately."
-  }
+  },
+  "pages_deployment_status": "SUCCESS",
+  "pages_url": "https://simondongxiao.github.io/crypto-macro-daily-monitor/",
+  "notification_status": "ACCEPTED",
+  "notification_code": 0,
+  "finalized_at_bjt": "2026-12-05T10:59:19.849685+08:00",
+  "final_status": "SUCCESS"
 }
