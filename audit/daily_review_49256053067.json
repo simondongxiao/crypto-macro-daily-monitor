@@ -1,0 +1,340 @@
+{
+  "run_id": "49256053067",
+  "report_date": "2026-12-14",
+  "generated_at_bjt": "2026-12-14T17:37:24.654424+08:00",
+  "generation_status": "DUPLICATE_SKIP",
+  "reused_report": "reports/crypto_macro_daily_2026-12-14_172524BJT.docx",
+  "reused_html": "reports/crypto_macro_daily_2026-12-14_172524BJT.html",
+  "note": "A successful report already exists for this business date; no historical report was overwritten.",
+  "data_sources": {
+    "generated_at": "2026-12-14T17:25:25.046232+08:00",
+    "fields": {
+      "derivatives.BTC.mark": {
+        "source": "OKX public SWAP API",
+        "captured_at": "2026-12-14T17:25:25.046235+08:00",
+        "data_timestamp": "2026-12-14T17:25:26.166000+08:00",
+        "success": true,
+        "fallback": true,
+        "estimated_or_derived": false,
+        "stale": false,
+        "timestamp_anomaly": null,
+        "note": ""
+      },
+      "derivatives.BTC.funding": {
+        "source": "OKX public SWAP API",
+        "captured_at": "2026-12-14T17:25:25.046235+08:00",
+        "data_timestamp": "2026-12-15T00:00:00+08:00",
+        "success": true,
+        "fallback": true,
+        "estimated_or_derived": false,
+        "stale": false,
+        "timestamp_anomaly": "FUTURE_TIMESTAMP_OR_NEXT_SETTLEMENT",
+        "note": ""
+      },
+      "derivatives.BTC.oi": {
+        "source": "OKX public SWAP API",
+        "captured_at": "2026-12-14T17:25:25.046235+08:00",
+        "data_timestamp": "2026-12-14T17:25:27.549000+08:00",
+        "success": true,
+        "fallback": true,
+        "estimated_or_derived": false,
+        "stale": false,
+        "timestamp_anomaly": null,
+        "note": ""
+      },
+      "derivatives.BTC.taker": {
+        "source": "OKX public SWAP API",
+        "captured_at": "2026-12-14T17:25:25.046235+08:00",
+        "data_timestamp": "2026-12-14T17:25:26.166000+08:00",
+        "success": true,
+        "fallback": true,
+        "estimated_or_derived": true,
+        "stale": false,
+        "timestamp_anomaly": null,
+        "note": "Derived from the latest public trades snapshot; no native historical taker series."
+      },
+      "derivatives.BTC.volume": {
+        "source": "OKX public SWAP API",
+        "captured_at": "2026-12-14T17:25:25.046235+08:00",
+        "data_timestamp": "2026-12-14T17:25:26.166000+08:00",
+        "success": true,
+        "fallback": true,
+        "estimated_or_derived": true,
+        "stale": false,
+        "timestamp_anomaly": null,
+        "note": ""
+      },
+      "derivatives.BTC.klines": {
+        "source": "OKX public SWAP API",
+        "captured_at": "2026-12-14T17:25:25.046235+08:00",
+        "data_timestamp": "2026-12-14T16:00:00+08:00",
+        "success": true,
+        "fallback": true,
+        "estimated_or_derived": false,
+        "stale": false,
+        "timestamp_anomaly": null,
+        "note": ""
+      },
+      "derivatives.ETH.mark": {
+        "source": "OKX public SWAP API",
+        "captured_at": "2026-12-14T17:25:28.848739+08:00",
+        "data_timestamp": "2026-12-14T17:25:28.572000+08:00",
+        "success": true,
+        "fallback": true,
+        "estimated_or_derived": false,
+        "stale": false,
+        "timestamp_anomaly": null,
+        "note": ""
+      },
+      "derivatives.ETH.funding": {
+        "source": "OKX public SWAP API",
+        "captured_at": "2026-12-14T17:25:28.848739+08:00",
+        "data_timestamp": "2026-12-15T00:00:00+08:00",
+        "success": true,
+        "fallback": true,
+        "estimated_or_derived": false,
+        "stale": false,
+        "timestamp_anomaly": "FUTURE_TIMESTAMP_OR_NEXT_SETTLEMENT",
+        "note": ""
+      },
+      "derivatives.ETH.oi": {
+        "source": "OKX public SWAP API",
+        "captured_at": "2026-12-14T17:25:28.848739+08:00",
+        "data_timestamp": "2026-12-14T17:25:29.812000+08:00",
+        "success": true,
+        "fallback": true,
+        "estimated_or_derived": false,
+        "stale": false,
+        "timestamp_anomaly": null,
+        "note": ""
+      },
+      "derivatives.ETH.taker": {
+        "source": "OKX public SWAP API",
+        "captured_at": "2026-12-14T17:25:28.848739+08:00",
+        "data_timestamp": "2026-12-14T17:25:28.572000+08:00",
+        "success": true,
+        "fallback": true,
+        "estimated_or_derived": true,
+        "stale": false,
+        "timestamp_anomaly": null,
+        "note": "Derived from the latest public trades snapshot; no native historical taker series."
+      },
+      "derivatives.ETH.volume": {
+        "source": "OKX public SWAP API",
+        "captured_at": "2026-12-14T17:25:28.848739+08:00",
+        "data_timestamp": "2026-12-14T17:25:28.572000+08:00",
+        "success": true,
+        "fallback": true,
+        "estimated_or_derived": true,
+        "stale": false,
+        "timestamp_anomaly": null,
+        "note": ""
+      },
+      "derivatives.ETH.klines": {
+        "source": "OKX public SWAP API",
+        "captured_at": "2026-12-14T17:25:28.848739+08:00",
+        "data_timestamp": "2026-12-14T16:00:00+08:00",
+        "success": true,
+        "fallback": true,
+        "estimated_or_derived": false,
+        "stale": false,
+        "timestamp_anomaly": null,
+        "note": ""
+      },
+      "derivatives.SOL.mark": {
+        "source": "OKX public SWAP API",
+        "captured_at": "2026-12-14T17:25:31.076746+08:00",
+        "data_timestamp": "2026-12-14T17:25:31.266000+08:00",
+        "success": true,
+        "fallback": true,
+        "estimated_or_derived": false,
+        "stale": false,
+        "timestamp_anomaly": null,
+        "note": ""
+      },
+      "derivatives.SOL.funding": {
+        "source": "OKX public SWAP API",
+        "captured_at": "2026-12-14T17:25:31.076746+08:00",
+        "data_timestamp": "2026-12-15T00:00:00+08:00",
+        "success": true,
+        "fallback": true,
+        "estimated_or_derived": false,
+        "stale": false,
+        "timestamp_anomaly": "FUTURE_TIMESTAMP_OR_NEXT_SETTLEMENT",
+        "note": ""
+      },
+      "derivatives.SOL.oi": {
+        "source": "OKX public SWAP API",
+        "captured_at": "2026-12-14T17:25:31.076746+08:00",
+        "data_timestamp": "2026-12-14T17:25:32.027000+08:00",
+        "success": true,
+        "fallback": true,
+        "estimated_or_derived": false,
+        "stale": false,
+        "timestamp_anomaly": null,
+        "note": ""
+      },
+      "derivatives.SOL.taker": {
+        "source": "OKX public SWAP API",
+        "captured_at": "2026-12-14T17:25:31.076746+08:00",
+        "data_timestamp": "2026-12-14T17:25:31.266000+08:00",
+        "success": true,
+        "fallback": true,
+        "estimated_or_derived": true,
+        "stale": false,
+        "timestamp_anomaly": null,
+        "note": "Derived from the latest public trades snapshot; no native historical taker series."
+      },
+      "derivatives.SOL.volume": {
+        "source": "OKX public SWAP API",
+        "captured_at": "2026-12-14T17:25:31.076746+08:00",
+        "data_timestamp": "2026-12-14T17:25:31.266000+08:00",
+        "success": true,
+        "fallback": true,
+        "estimated_or_derived": true,
+        "stale": false,
+        "timestamp_anomaly": null,
+        "note": ""
+      },
+      "derivatives.SOL.klines": {
+        "source": "OKX public SWAP API",
+        "captured_at": "2026-12-14T17:25:31.076746+08:00",
+        "data_timestamp": "2026-12-14T16:00:00+08:00",
+        "success": true,
+        "fallback": true,
+        "estimated_or_derived": false,
+        "stale": false,
+        "timestamp_anomaly": null,
+        "note": ""
+      },
+      "macro.S&P 500": {
+        "source": "Yahoo Finance chart API",
+        "captured_at": "2026-12-14T17:25:51.347939+08:00",
+        "data_timestamp": "2026-12-11T22:30:00+08:00",
+        "success": true,
+        "fallback": false,
+        "estimated_or_derived": false,
+        "stale": false,
+        "timestamp_anomaly": null,
+        "note": "Latest market close; weekend/holiday staleness is expected."
+      },
+      "macro.Nasdaq": {
+        "source": "Yahoo Finance chart API",
+        "captured_at": "2026-12-14T17:25:51.415630+08:00",
+        "data_timestamp": "2026-12-11T22:30:00+08:00",
+        "success": true,
+        "fallback": false,
+        "estimated_or_derived": false,
+        "stale": false,
+        "timestamp_anomaly": null,
+        "note": "Latest market close; weekend/holiday staleness is expected."
+      },
+      "macro.DXY": {
+        "source": "Yahoo Finance chart API",
+        "captured_at": "2026-12-14T17:25:51.461845+08:00",
+        "data_timestamp": "2026-12-14T13:00:00+08:00",
+        "success": true,
+        "fallback": false,
+        "estimated_or_derived": false,
+        "stale": false,
+        "timestamp_anomaly": null,
+        "note": "Latest market close; weekend/holiday staleness is expected."
+      },
+      "macro.US10Y": {
+        "source": "Yahoo Finance chart API",
+        "captured_at": "2026-12-14T17:25:51.506998+08:00",
+        "data_timestamp": "2026-12-11T21:20:00+08:00",
+        "success": true,
+        "fallback": false,
+        "estimated_or_derived": false,
+        "stale": false,
+        "timestamp_anomaly": null,
+        "note": "Latest market close; weekend/holiday staleness is expected."
+      },
+      "macro.Gold": {
+        "source": "Yahoo Finance chart API",
+        "captured_at": "2026-12-14T17:25:51.552157+08:00",
+        "data_timestamp": "2026-12-14T13:00:00+08:00",
+        "success": true,
+        "fallback": false,
+        "estimated_or_derived": false,
+        "stale": false,
+        "timestamp_anomaly": null,
+        "note": "Latest market close; weekend/holiday staleness is expected."
+      },
+      "macro.WTI": {
+        "source": "Yahoo Finance chart API",
+        "captured_at": "2026-12-14T17:25:51.598423+08:00",
+        "data_timestamp": "2026-12-14T13:00:00+08:00",
+        "success": true,
+        "fallback": false,
+        "estimated_or_derived": false,
+        "stale": false,
+        "timestamp_anomaly": null,
+        "note": "Latest market close; weekend/holiday staleness is expected."
+      },
+      "options.BTC": {
+        "source": "Deribit public options API",
+        "captured_at": "2026-12-14T17:25:51.648676+08:00",
+        "data_timestamp": null,
+        "success": true,
+        "fallback": false,
+        "estimated_or_derived": false,
+        "stale": null,
+        "timestamp_anomaly": null,
+        "note": "The response has no single universal snapshot timestamp; retrieval time is recorded."
+      },
+      "options.ETH": {
+        "source": "Deribit public options API",
+        "captured_at": "2026-12-14T17:25:51.832363+08:00",
+        "data_timestamp": null,
+        "success": true,
+        "fallback": false,
+        "estimated_or_derived": false,
+        "stale": null,
+        "timestamp_anomaly": null,
+        "note": "The response has no single universal snapshot timestamp; retrieval time is recorded."
+      },
+      "stablecoins.total_usd": {
+        "source": "DefiLlama stablecoins API",
+        "captured_at": "2026-12-14T17:25:25.046232+08:00",
+        "data_timestamp": null,
+        "success": true,
+        "fallback": false,
+        "estimated_or_derived": false,
+        "stale": null,
+        "timestamp_anomaly": null,
+        "note": "Aggregate is derived by summing peggedAssets; API response has no single aggregate timestamp."
+      },
+      "depth_btc": {
+        "source": "OKX public SWAP order-book API",
+        "captured_at": "2026-12-14T17:25:25.046232+08:00",
+        "data_timestamp": null,
+        "success": true,
+        "fallback": false,
+        "estimated_or_derived": false,
+        "stale": null,
+        "timestamp_anomaly": null,
+        "note": "Order-book snapshot retrieval time is the freshness timestamp."
+      },
+      "whale_treasury_orderflow": {
+        "source": "Binance/OKX spot + mempool.space + SEC EDGAR adapters",
+        "captured_at": "2026-12-14T17:25:25.046232+08:00",
+        "data_timestamp": "2026-12-14T17:25:25.046232+08:00",
+        "success": true,
+        "fallback": false,
+        "estimated_or_derived": true,
+        "stale": null,
+        "timestamp_anomaly": null,
+        "note": "Subfields retain their own venue/evidence coverage; wallet-labelled CEX netflow may be unavailable."
+      }
+    },
+    "summary": {
+      "field_count": 29,
+      "success_count": 29,
+      "stale_count": 0,
+      "estimated_or_derived_count": 7
+    },
+    "guardrail": "A successful report only means the document build completed; field-level availability and freshness are recorded separately."
+  }
+}
