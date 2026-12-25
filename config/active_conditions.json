@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "assets": {
     "BTCUSDT": {
       "long_zone": [],
       "short_zone": [
-        46842.25,
-        47022.25
+        47673.81,
+        47853.81
       ],
       "alerted_long": false,
       "alerted_short": false
