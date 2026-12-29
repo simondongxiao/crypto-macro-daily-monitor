@@ -1,0 +1,10 @@
+{
+  "business_date": "2026-12-29",
+  "status": "ACCEPTED",
+  "code": 0,
+  "accepted_at_bjt": "2026-12-29T11:33:29.385407+08:00",
+  "report": "crypto_macro_daily_2026-12-29_113235BJT.docx",
+  "html_url": "https://simondongxiao.github.io/crypto-macro-daily-monitor/",
+  "report_url": "https://github.com/simondongxiao/crypto-macro-daily-monitor/raw/refs/heads/main/reports/crypto_macro_daily_2026-12-29_113235BJT.docx",
+  "run_url": "https://github.com/simondongxiao/crypto-macro-daily-monitor/actions/runs/52441692927"
+}
