@@ -11,7 +11,7 @@
         49375.61
       ],
       "alerted_long": false,
-      "alerted_short": false
+      "alerted_short": true
     },
     "ETHUSDT": {
       "long_zone": [],
@@ -26,5 +26,11 @@
       "alerted_short": false
     }
   },
-  "sent_alerts": {}
+  "sent_alerts": {
+    "2027-01-01:BTCUSDT:short:49195.61,49375.61": {
+      "status": "ACCEPTED",
+      "sent_at_bjt": "2027-01-01T11:26:35.754868+08:00",
+      "source": "CoinGecko"
+    }
+  }
 }
